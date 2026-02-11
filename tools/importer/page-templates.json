@@ -1,0 +1,66 @@
+{
+  "templates": [
+    {
+      "name": "wknd-homepage",
+      "urls": ["https://wknd.site/us/en.html"],
+      "description": "WKND homepage with hero carousel, featured article teaser, article cards, adventure hero, and adventure cards",
+      "blocks": [
+        {
+          "name": "carousel",
+          "instances": [".cmp-carousel--hero"]
+        },
+        {
+          "name": "hero",
+          "instances": [".cmp-teaser--featured", ".cmp-teaser--hero.cmp-teaser--imagebottom"]
+        },
+        {
+          "name": "cards",
+          "instances": [".image-list.list"]
+        }
+      ]
+    },
+    {
+      "name": "wknd-adventures",
+      "urls": ["https://wknd.site/us/en/adventures.html"],
+      "description": "WKND adventures listing page with hero teaser and 16 adventure cards in an image list",
+      "blocks": [
+        {
+          "name": "hero",
+          "instances": [".cmp-teaser--hero"]
+        },
+        {
+          "name": "cards",
+          "instances": [".image-list.list"]
+        }
+      ]
+    },
+    {
+      "name": "wknd-adventure-detail",
+      "urls": [
+        "https://wknd.site/us/en/adventures/bali-surf-camp.html",
+        "https://wknd.site/us/en/adventures/beervana-portland.html",
+        "https://wknd.site/us/en/adventures/climbing-new-zealand.html",
+        "https://wknd.site/us/en/adventures/colorado-rock-climbing.html",
+        "https://wknd.site/us/en/adventures/cycling-southern-utah.html",
+        "https://wknd.site/us/en/adventures/cycling-tuscany.html",
+        "https://wknd.site/us/en/adventures/downhill-skiing-wyoming.html",
+        "https://wknd.site/us/en/adventures/gastronomic-marais-tour.html",
+        "https://wknd.site/us/en/adventures/napa-wine-tasting.html",
+        "https://wknd.site/us/en/adventures/riverside-camping-australia.html",
+        "https://wknd.site/us/en/adventures/ski-touring-mont-blanc.html",
+        "https://wknd.site/us/en/adventures/surf-camp-costa-rica.html",
+        "https://wknd.site/us/en/adventures/tahoe-skiing.html",
+        "https://wknd.site/us/en/adventures/west-coast-cycling.html",
+        "https://wknd.site/us/en/adventures/whistler-mountain-biking.html",
+        "https://wknd.site/us/en/adventures/yosemite-backpacking.html"
+      ],
+      "description": "WKND adventure detail page with hero image, title, properties sidebar (columns block), and description",
+      "blocks": [
+        {
+          "name": "columns",
+          "instances": [".cmp-contentfragment__elements"]
+        }
+      ]
+    }
+  ]
+}
